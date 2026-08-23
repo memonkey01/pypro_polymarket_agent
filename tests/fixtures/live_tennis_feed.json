@@ -1,0 +1,32 @@
+{
+  "data": [
+    {
+      "id": "lt_88012",
+      "status": "live",
+      "players": {"p1": {"name": "C. Alcaraz"}, "p2": {"name": "J. Sinner"}},
+      "score": {
+        "sets": {"p1": 1, "p2": 1},
+        "games": {"p1": 5, "p2": 4},
+        "points": {"p1": "30", "p2": "40"},
+        "server": 1
+      }
+    },
+    {
+      "id": "lt_88013",
+      "status": "retired",
+      "players": {"p1": {"name": "N. Djokovic"}, "p2": {"name": "D. Medvedev"}},
+      "score": {
+        "sets": {"p1": 2, "p2": 0},
+        "games": {"p1": 3, "p2": 1},
+        "points": {"p1": "15", "p2": "0"},
+        "server": 2
+      }
+    },
+    {
+      "id": "lt_88014",
+      "status": "walkover",
+      "players": {"p1": {"name": "I. Swiatek"}, "p2": {"name": "A. Sabalenka"}},
+      "score": {}
+    }
+  ]
+}
